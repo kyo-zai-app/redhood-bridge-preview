@@ -20,9 +20,29 @@ function layout(){
   orig.style.left=(pos==='left'?edge:pos==='right'?stage.clientWidth-edge-w:(stage.clientWidth-w)/2)+'px';
   $('bridge').style.left=({left:'51%',center:'4%',right:'19%'})[pos];
   const a=assets.get(scene.effect);
-  if(!a){$('effect').hidden=true;return;}
-  const p=a.placements.find(p=>p.side===$('side').value && p.percent===+$('percent').value);
-  Object.assign($('effect').style,{left:p.xy[0]*k+'px',top:p.xy[1]*k+'px',width:p.size[0]*k+'px',height:p.size[1]*k+'px',transform:p.flip_x?'scaleX(-1)':'none'});
+  if(!a){
+    $('effect').hidden=true;
+    $('effect').style.rotate='';
+    return;
+  }
+  const side=$('side').value;
+  const p=a.placements.find(p=>p.side===side && p.percent===+$('percent').value);
+  const [width,height]=p.size.map(size=>size*k);
+  let [left,top]=p.xy.map(position=>position*k);
+  let rotation='';
+  if(scene.id==='S06' && scene.effect==='effect/R-B'){
+    const angle=25;
+    rotation=(side==='right'?angle:-angle)+'deg';
+    // Keep the existing center unless the rotated image would reach the stage edge.
+    const radians=angle*Math.PI/180;
+    const halfWidth=(width*Math.cos(radians)+height*Math.sin(radians))/2;
+    const halfHeight=(width*Math.sin(radians)+height*Math.cos(radians))/2;
+    const clampCenter=(center,halfSize,stageSize)=>Math.max(halfSize+2,Math.min(center,stageSize-halfSize-2));
+    left=clampCenter(orig.offsetLeft+left+width/2,halfWidth,stage.clientWidth)-orig.offsetLeft-width/2;
+    top=clampCenter(orig.offsetTop+top+height/2,halfHeight,stage.clientHeight)-orig.offsetTop-height/2;
+  }
+  // The animation controls scale separately, so it does not replace the layout rotation.
+  Object.assign($('effect').style,{left:left+'px',top:top+'px',width:width+'px',height:height+'px',transform:p.flip_x?'scaleX(-1)':'none',rotate:rotation});
 }
 function stopFx(){if(fx){fx.onfinish=null;fx.cancel();fx=null;} $('effect').hidden=true;}
 function showFx(play=false){
