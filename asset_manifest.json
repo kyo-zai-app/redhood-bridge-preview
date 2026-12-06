@@ -1,0 +1,1280 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "person_bbox": [
+    103,
+    14,
+    834,
+    1495
+  ],
+  "head_pivot": [
+    533,
+    435
+  ],
+  "order_back_to_front": [
+    "head_hood",
+    "eyes",
+    "mouth",
+    "foreground_hair"
+  ],
+  "effect_layer": "screen",
+  "assets": [
+    {
+      "id": "eyes/E-A",
+      "path": "eyes/E-A.png",
+      "slot": "eyes",
+      "source_candidate": "E-A",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "3bc4dc47901646a9d249ba821402b883f9ad2f9a960f3a5db3fff4e51b451198",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "mouth/E-A",
+      "path": "mouth/E-A.png",
+      "slot": "mouth",
+      "source_candidate": "E-A",
+      "width": 185,
+      "height": 55,
+      "xy": [
+        503,
+        328
+      ],
+      "image_center": [
+        595.5,
+        355.5
+      ],
+      "head_local": [
+        62.5,
+        79.5
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        82,
+        3,
+        137,
+        45
+      ],
+      "sha256": "18cebde15ba0fd17d955da8673560bdbf29dc14a68be79b3ceedfedb88cff5d3",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "eyes/T-A",
+      "path": "eyes/T-A.png",
+      "slot": "eyes",
+      "source_candidate": "T-A",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "7aa9303d1cc50d8b57f7e887791ce0ab691cce0928b79e715deea6e45719617c",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "mouth/T-A",
+      "path": "mouth/T-A.png",
+      "slot": "mouth",
+      "source_candidate": "T-A",
+      "width": 185,
+      "height": 55,
+      "xy": [
+        503,
+        328
+      ],
+      "image_center": [
+        595.5,
+        355.5
+      ],
+      "head_local": [
+        62.5,
+        79.5
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        82,
+        3,
+        137,
+        45
+      ],
+      "sha256": "bbb7e9a95a03711d060f851af2f8cb3a61bb6056fe51f9900e77bf0e08f324d2",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "eyes/J-A",
+      "path": "eyes/J-A.png",
+      "slot": "eyes",
+      "source_candidate": "J-A",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "6de6c4446ce1b839f48a641dc5990a2f36c037532556cd35a127791caa6cac9d",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "mouth/J-A",
+      "path": "mouth/J-A.png",
+      "slot": "mouth",
+      "source_candidate": "J-A",
+      "width": 185,
+      "height": 55,
+      "xy": [
+        503,
+        328
+      ],
+      "image_center": [
+        595.5,
+        355.5
+      ],
+      "head_local": [
+        62.5,
+        79.5
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        82,
+        3,
+        137,
+        45
+      ],
+      "sha256": "8667c506c5f215638e55f5b9f79d8f6c41c93c3dc03df00d6b746edf66de21c1",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "eyes/J-B",
+      "path": "eyes/J-B.png",
+      "slot": "eyes",
+      "source_candidate": "J-B",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "346032c01ccb1bc364694b646cb070dc92534d0788dbf7bec7260f50f9d12b99",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "mouth/J-B",
+      "path": "mouth/J-B.png",
+      "slot": "mouth",
+      "source_candidate": "J-B",
+      "width": 185,
+      "height": 55,
+      "xy": [
+        503,
+        328
+      ],
+      "image_center": [
+        595.5,
+        355.5
+      ],
+      "head_local": [
+        62.5,
+        79.5
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        81,
+        3,
+        137,
+        45
+      ],
+      "sha256": "1d5f3e72c2d9d2c8cdc1316a128d9366c9d27fea666f3a3894a2d72f4aaefad3",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "eyes/BL-HA",
+      "path": "eyes/BL-HA.png",
+      "slot": "eyes",
+      "source_candidate": "BL-HA",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "d3f1ddb32e323d1642ccf7f838357a6cb53748602d1af673a2455c6036612ace",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "eyes/BL-CA",
+      "path": "eyes/BL-CA.png",
+      "slot": "eyes",
+      "source_candidate": "BL-CA",
+      "width": 185,
+      "height": 106,
+      "xy": [
+        503,
+        222
+      ],
+      "image_center": [
+        595.5,
+        275.0
+      ],
+      "head_local": [
+        62.5,
+        160.0
+      ],
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        7,
+        148,
+        103
+      ],
+      "sha256": "cb461dfb3f4370fa7d03f183c15cba5ef6cffbbb2a6722796b40b5428eccf855",
+      "timing_ms": null,
+      "placements": []
+    },
+    {
+      "id": "effect/Q-B",
+      "path": "effect/Q-B.png",
+      "slot": "effect",
+      "source_candidate": "Q-B",
+      "width": 125,
+      "height": 176,
+      "xy": [
+        810,
+        49
+      ],
+      "image_center": [
+        872.5,
+        137.0
+      ],
+      "head_local": null,
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        125,
+        176
+      ],
+      "sha256": "f9647e63c35328fcfce17291bfef00b59a2a4d02e923cbf3a927fb1063bba8c3",
+      "timing_ms": [
+        180,
+        650,
+        200
+      ],
+      "placements": [
+        {
+          "id": "Q-B",
+          "side": "right",
+          "percent": 100,
+          "xy": [
+            810,
+            49
+          ],
+          "size": [
+            125,
+            176
+          ],
+          "center": [
+            872.5,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "Q-B",
+          "side": "right",
+          "percent": 125,
+          "xy": [
+            795,
+            27
+          ],
+          "size": [
+            156,
+            220
+          ],
+          "center": [
+            873.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "Q-B",
+          "side": "right",
+          "percent": 150,
+          "xy": [
+            779,
+            5
+          ],
+          "size": [
+            188,
+            264
+          ],
+          "center": [
+            873.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "Q-B",
+          "side": "left",
+          "percent": 100,
+          "xy": [
+            46,
+            9
+          ],
+          "size": [
+            125,
+            176
+          ],
+          "center": [
+            108.5,
+            97.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "Q-B",
+          "side": "left",
+          "percent": 125,
+          "xy": [
+            31,
+            4
+          ],
+          "size": [
+            156,
+            220
+          ],
+          "center": [
+            109.0,
+            114.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "Q-B",
+          "side": "left",
+          "percent": 150,
+          "xy": [
+            -16,
+            4
+          ],
+          "size": [
+            188,
+            264
+          ],
+          "center": [
+            78.0,
+            136.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        }
+      ]
+    },
+    {
+      "id": "effect/S-B",
+      "path": "effect/S-B.png",
+      "slot": "effect",
+      "source_candidate": "S-B",
+      "width": 192,
+      "height": 158,
+      "xy": [
+        776,
+        58
+      ],
+      "image_center": [
+        872.0,
+        137.0
+      ],
+      "head_local": null,
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        192,
+        158
+      ],
+      "sha256": "0f82614954a20c76a634f4bba77e65be15099e011c8d0bd44085eff81a58b347",
+      "timing_ms": [
+        260,
+        520,
+        200
+      ],
+      "placements": [
+        {
+          "id": "S-B",
+          "side": "right",
+          "percent": 100,
+          "xy": [
+            776,
+            58
+          ],
+          "size": [
+            192,
+            158
+          ],
+          "center": [
+            872.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "S-B",
+          "side": "right",
+          "percent": 125,
+          "xy": [
+            752,
+            38
+          ],
+          "size": [
+            240,
+            198
+          ],
+          "center": [
+            872.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "S-B",
+          "side": "right",
+          "percent": 150,
+          "xy": [
+            757,
+            19
+          ],
+          "size": [
+            288,
+            237
+          ],
+          "center": [
+            901.0,
+            137.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            21,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "S-B",
+          "side": "left",
+          "percent": 100,
+          "xy": [
+            12,
+            9
+          ],
+          "size": [
+            192,
+            158
+          ],
+          "center": [
+            108.0,
+            88.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "S-B",
+          "side": "left",
+          "percent": 125,
+          "xy": [
+            -41,
+            4
+          ],
+          "size": [
+            240,
+            198
+          ],
+          "center": [
+            79.0,
+            103.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            41,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "S-B",
+          "side": "left",
+          "percent": 150,
+          "xy": [
+            -118,
+            4
+          ],
+          "size": [
+            288,
+            237
+          ],
+          "center": [
+            26.0,
+            122.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            118,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        }
+      ]
+    },
+    {
+      "id": "effect/L-B",
+      "path": "effect/L-B.png",
+      "slot": "effect",
+      "source_candidate": "L-B",
+      "width": 149,
+      "height": 194,
+      "xy": [
+        798,
+        40
+      ],
+      "image_center": [
+        872.5,
+        137.0
+      ],
+      "head_local": null,
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        149,
+        194
+      ],
+      "sha256": "c8029e682727e28eb7a0519077e5beb14dbfb8ddfb7d3f69d95cd388126465da",
+      "timing_ms": [
+        180,
+        520,
+        200
+      ],
+      "placements": [
+        {
+          "id": "L-B",
+          "side": "right",
+          "percent": 100,
+          "xy": [
+            798,
+            40
+          ],
+          "size": [
+            149,
+            194
+          ],
+          "center": [
+            872.5,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "L-B",
+          "side": "right",
+          "percent": 125,
+          "xy": [
+            780,
+            16
+          ],
+          "size": [
+            186,
+            243
+          ],
+          "center": [
+            873.0,
+            137.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "L-B",
+          "side": "right",
+          "percent": 150,
+          "xy": [
+            761,
+            4
+          ],
+          "size": [
+            224,
+            291
+          ],
+          "center": [
+            873.0,
+            149.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "L-B",
+          "side": "left",
+          "percent": 100,
+          "xy": [
+            34,
+            9
+          ],
+          "size": [
+            149,
+            194
+          ],
+          "center": [
+            108.5,
+            106.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "L-B",
+          "side": "left",
+          "percent": 125,
+          "xy": [
+            4,
+            4
+          ],
+          "size": [
+            186,
+            243
+          ],
+          "center": [
+            97.0,
+            125.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "L-B",
+          "side": "left",
+          "percent": 150,
+          "xy": [
+            -64,
+            4
+          ],
+          "size": [
+            224,
+            291
+          ],
+          "center": [
+            48.0,
+            149.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        }
+      ]
+    },
+    {
+      "id": "effect/R-B",
+      "path": "effect/R-B.png",
+      "slot": "effect",
+      "source_candidate": "R-B",
+      "width": 166,
+      "height": 94,
+      "xy": [
+        789,
+        90
+      ],
+      "image_center": [
+        872.0,
+        137.0
+      ],
+      "head_local": null,
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        166,
+        94
+      ],
+      "sha256": "41c75b2048cc6098b67a9736421473cce9dcc2f6dbca25f39d07d548357afcf6",
+      "timing_ms": [
+        140,
+        280,
+        160
+      ],
+      "placements": [
+        {
+          "id": "R-B",
+          "side": "right",
+          "percent": 100,
+          "xy": [
+            789,
+            90
+          ],
+          "size": [
+            166,
+            94
+          ],
+          "center": [
+            872.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "R-B",
+          "side": "right",
+          "percent": 125,
+          "xy": [
+            768,
+            78
+          ],
+          "size": [
+            208,
+            118
+          ],
+          "center": [
+            872.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "R-B",
+          "side": "right",
+          "percent": 150,
+          "xy": [
+            748,
+            67
+          ],
+          "size": [
+            249,
+            141
+          ],
+          "center": [
+            872.5,
+            137.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "R-B",
+          "side": "left",
+          "percent": 100,
+          "xy": [
+            25,
+            9
+          ],
+          "size": [
+            166,
+            94
+          ],
+          "center": [
+            108.0,
+            56.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "R-B",
+          "side": "left",
+          "percent": 125,
+          "xy": [
+            4,
+            4
+          ],
+          "size": [
+            208,
+            118
+          ],
+          "center": [
+            108.0,
+            63.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "R-B",
+          "side": "left",
+          "percent": 150,
+          "xy": [
+            -16,
+            4
+          ],
+          "size": [
+            249,
+            141
+          ],
+          "center": [
+            108.5,
+            74.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            16,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        }
+      ]
+    },
+    {
+      "id": "effect/K-B",
+      "path": "effect/K-B.png",
+      "slot": "effect",
+      "source_candidate": "K-B",
+      "width": 192,
+      "height": 194,
+      "xy": [
+        776,
+        40
+      ],
+      "image_center": [
+        872.0,
+        137.0
+      ],
+      "head_local": null,
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        192,
+        194
+      ],
+      "sha256": "8a279fd2308bc1cd5416d9f6bb5bcda56c0a617feff0bf2cc04812532e2867a2",
+      "timing_ms": [
+        240,
+        470,
+        220
+      ],
+      "placements": [
+        {
+          "id": "K-B",
+          "side": "right",
+          "percent": 100,
+          "xy": [
+            776,
+            40
+          ],
+          "size": [
+            192,
+            194
+          ],
+          "center": [
+            872.0,
+            137.0
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "K-B",
+          "side": "right",
+          "percent": 125,
+          "xy": [
+            752,
+            16
+          ],
+          "size": [
+            240,
+            243
+          ],
+          "center": [
+            872.0,
+            137.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "K-B",
+          "side": "right",
+          "percent": 150,
+          "xy": [
+            728,
+            4
+          ],
+          "size": [
+            288,
+            291
+          ],
+          "center": [
+            872.0,
+            149.5
+          ],
+          "flip_x": false,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "K-B",
+          "side": "left",
+          "percent": 100,
+          "xy": [
+            12,
+            9
+          ],
+          "size": [
+            192,
+            194
+          ],
+          "center": [
+            108.0,
+            106.0
+          ],
+          "flip_x": true,
+          "external_padding_LTRB": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "K-B",
+          "side": "left",
+          "percent": 125,
+          "xy": [
+            -43,
+            4
+          ],
+          "size": [
+            240,
+            243
+          ],
+          "center": [
+            77.0,
+            125.5
+          ],
+          "flip_x": true,
+          "external_padding_LTRB": [
+            43,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        },
+        {
+          "id": "K-B",
+          "side": "left",
+          "percent": 150,
+          "xy": [
+            -118,
+            4
+          ],
+          "size": [
+            288,
+            291
+          ],
+          "center": [
+            26.0,
+            149.5
+          ],
+          "flip_x": true,
+          "external_padding_LTRB": [
+            118,
+            0,
+            0,
+            0
+          ],
+          "overlap_pixels": 0
+        }
+      ]
+    }
+  ]
+}
