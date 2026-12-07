@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>赤ずきんとぴったりの橋｜動作比較試験</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead">
+      <p>Phase 2C-1 · 動作比較試験</p>
+      <h1>赤ずきんとぴったりの橋</h1>
+    </div>
+  </header>
+  <main>
+    <nav class="motions" aria-label="試作動作">
+      <button data-motion="A" aria-pressed="true"><b>A</b><span>自然な待機</span></button>
+      <button data-motion="B" aria-pressed="false"><b>B</b><span>一緒に考える</span></button>
+      <button data-motion="C" aria-pressed="false"><b>C</b><span>小さな喜び</span></button>
+    </nav>
+
+    <section class="viewer" aria-labelledby="scene-title">
+      <div class="viewer-header">
+        <div>
+          <p id="scene-meta">S01 ／ N ／ 記号なし</p>
+          <h2 id="scene-title">通常待機</h2>
+        </div>
+        <label for="scene">場面を選ぶ<select id="scene"></select></label>
+      </div>
+      <div class="pair" id="pair" data-background="light">
+        <figure>
+          <figcaption>従来版 <span>頭部リグ</span></figcaption>
+          <div class="stage" id="old-stage">
+            <div class="ground"></div>
+            <canvas width="320" height="480" role="img" aria-label="従来版の赤ずきん"></canvas>
+            <img class="effect" alt="" hidden>
+          </div>
+        </figure>
+        <figure>
+          <figcaption>全身動作版 <span>斜め前向き全身リグ</span></figcaption>
+          <div class="stage" id="full-stage">
+            <div class="ground"></div>
+            <canvas width="320" height="480" role="img" aria-label="全身動作版の赤ずきん"></canvas>
+            <img class="effect" alt="" hidden>
+          </div>
+        </figure>
+      </div>
+      <div class="transport">
+        <div class="play-controls">
+          <button id="play" class="primary">再生</button>
+          <button id="pause" disabled>一時停止</button>
+          <label for="speed"><span>速度</span><select id="speed"><option value="1">等速</option><option value="0.5">0.5×</option></select></label>
+        </div>
+        <div class="time">
+          <progress id="progress" max="1" value="0" aria-label="再生位置"></progress>
+          <span id="clock">0.00 秒</span>
+        </div>
+      </div>
+      <div class="viewer-footer">
+        <p id="status" role="status">読み込み中</p>
+        <p id="comparison-note"></p>
+      </div>
+    </section>
+
+    <section class="settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">表示設定</h2>
+      <div class="selects">
+        <label>人物の高さ<select id="height"><option value="120">120 px</option><option value="180" selected>180 px</option><option value="240">240 px</option></select></label>
+        <label>背景<select id="background"><option value="light">淡色</option><option value="dark">濃色</option><option value="grass">草原</option></select></label>
+        <label>記号の位置<select id="side"><option value="right">右側</option><option value="left">左側</option></select></label>
+      </div>
+      <div class="toggles">
+        <label><input type="checkbox" id="effects" checked>記号を表示</label>
+        <label><input type="checkbox" id="auto" checked>自動まばたき</label>
+        <label><input type="checkbox" id="staticMode">静止比較</label>
+        <label><input type="checkbox" id="reduced">動作を簡略化</label>
+      </div>
+    </section>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
