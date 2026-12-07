@@ -1,0 +1,162 @@
+{
+  "asset_manifest": "asset_manifest.json",
+  "scenes": [
+    {
+      "id": "S01",
+      "label": "通常待機",
+      "expression": "N",
+      "eyes": "none",
+      "mouth": "none",
+      "effect": "none",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "none",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "none"
+        ],
+        "mouth_held": "none",
+        "restore_eyes": "none",
+        "restore_mouth": "none"
+      },
+      "body_future": "通常／まばたき",
+      "display_policy": "常時の基準。記号なし"
+    },
+    {
+      "id": "S02",
+      "label": "橋の制作中",
+      "expression": "E-A",
+      "eyes": "eyes/E-A",
+      "mouth": "mouth/E-A",
+      "effect": "none",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "eyes/E-A",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "eyes/E-A"
+        ],
+        "mouth_held": "mouth/E-A",
+        "restore_eyes": "eyes/E-A",
+        "restore_mouth": "mouth/E-A"
+      },
+      "body_future": "見守り",
+      "display_policy": "原則記号なし"
+    },
+    {
+      "id": "S03",
+      "label": "橋が短い",
+      "expression": "T-A",
+      "eyes": "eyes/T-A",
+      "mouth": "mouth/T-A",
+      "effect": "effect/Q-B",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "eyes/T-A",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "eyes/T-A"
+        ],
+        "mouth_held": "mouth/T-A",
+        "restore_eyes": "eyes/T-A",
+        "restore_mouth": "mouth/T-A"
+      },
+      "body_future": "隙間を見る",
+      "display_policy": "制作途中の毎操作では表示しない。提示条件は後工程"
+    },
+    {
+      "id": "S04",
+      "label": "橋が長すぎる",
+      "expression": "T-A",
+      "eyes": "eyes/T-A",
+      "mouth": "mouth/T-A",
+      "effect": "effect/S-B",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "eyes/T-A",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "eyes/T-A"
+        ],
+        "mouth_held": "mouth/T-A",
+        "restore_eyes": "eyes/T-A",
+        "restore_mouth": "mouth/T-A"
+      },
+      "body_future": "首かしげ",
+      "display_policy": "状態変化時に一度。連続回転なし"
+    },
+    {
+      "id": "S05",
+      "label": "気づき・発見",
+      "expression": "E-A",
+      "eyes": "eyes/E-A",
+      "mouth": "mouth/E-A",
+      "effect": "effect/L-B",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "eyes/E-A",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "eyes/E-A"
+        ],
+        "mouth_held": "mouth/E-A",
+        "restore_eyes": "eyes/E-A",
+        "restore_mouth": "mouth/E-A"
+      },
+      "body_future": "期待・注目",
+      "display_policy": "具体的な発火条件は後工程。答えを先回りしない"
+    },
+    {
+      "id": "S06",
+      "label": "橋がぴったり",
+      "expression": "J-A",
+      "eyes": "eyes/J-A",
+      "mouth": "mouth/J-A",
+      "effect": "effect/R-B",
+      "blink": {
+        "enabled": true,
+        "eyes_sequence": [
+          "eyes/J-A",
+          "eyes/BL-HA",
+          "eyes/BL-CA",
+          "eyes/BL-HA",
+          "eyes/J-A"
+        ],
+        "mouth_held": "mouth/J-A",
+        "restore_eyes": "eyes/J-A",
+        "restore_mouth": "mouth/J-A"
+      },
+      "body_future": "うなずき",
+      "display_policy": "成立時に一度。渡り終えた喜びと区別"
+    },
+    {
+      "id": "S07",
+      "label": "橋を渡り終える",
+      "expression": "J-B",
+      "eyes": "eyes/J-B",
+      "mouth": "mouth/J-B",
+      "effect": "effect/K-B",
+      "blink": {
+        "enabled": false,
+        "eyes_sequence": [
+          "eyes/J-B"
+        ],
+        "mouth_held": "mouth/J-B",
+        "restore_eyes": "eyes/J-B",
+        "restore_mouth": "mouth/J-B"
+      },
+      "body_future": "喜び",
+      "display_policy": "通過完了時に一度"
+    }
+  ]
+}
