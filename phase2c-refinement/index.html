@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>赤ずきんとぴったりの橋｜動作の改善比較</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead">
+      <p>動作の改善比較 · Phase 2C-4A</p>
+      <h1>赤ずきんとぴったりの橋</h1>
+    </div>
+  </header>
+  <main>
+    <nav class="motions" aria-label="比較する動作">
+      <button data-motion="A" aria-pressed="true"><b>A</b>自然な待機</button>
+      <button data-motion="B" aria-pressed="false"><b>B</b>一緒に考える</button>
+      <button data-motion="C" aria-pressed="false"><b>C</b>小さな喜び</button>
+    </nav>
+    <section class="viewer" aria-labelledby="scene-title">
+      <div class="viewer-header">
+        <div>
+          <p id="scene-meta"></p>
+          <h2 id="scene-title">通常待機</h2>
+        </div>
+        <label for="scene">場面<select id="scene"></select></label>
+      </div>
+      <div class="transport">
+        <button id="play" class="primary" disabled>同時再生</button>
+        <button id="pause" disabled>一時停止</button>
+        <select id="speed" aria-label="再生速度"><option value="1">等速</option><option value="0.5">0.5倍速</option></select>
+        <label class="effect-toggle"><input id="effects" type="checkbox" checked>記号</label>
+      </div>
+      <div class="compare-options">
+        <label id="idle-option">待機の再生モード<select id="idle">
+          <option value="once">仕草をすぐ確認</option>
+          <option value="interval">本来の間隔を含む</option>
+        </select></label>
+        <div class="pair-select">
+          <label>左の案<select id="first"></select></label>
+          <label>右の案<select id="second"></select></label>
+        </div>
+        <p id="comparison-note"></p>
+      </div>
+      <div class="pair" id="pair" data-background="light"></div>
+      <p id="status" role="status">読み込み中</p>
+    </section>
+
+    <section class="settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">表示設定</h2>
+      <div class="selects">
+        <label>人物の高さ<select id="height"><option value="120">120 px</option><option value="180" selected>180 px</option><option value="240">240 px</option></select></label>
+        <label>背景<select id="background"><option value="light">淡色</option><option value="dark">濃色</option><option value="grass">草原</option></select></label>
+        <label>記号の位置<select id="side"><option value="right">右側</option><option value="left">左側</option></select></label>
+      </div>
+      <div class="toggles">
+        <label><input type="checkbox" id="auto">待機の自動まばたき</label>
+        <label><input type="checkbox" id="staticMode">静止比較</label>
+        <label><input type="checkbox" id="reduced">動作を簡略化</label>
+      </div>
+      <p id="blink-note">待機のまばたきは「本来の間隔を含む」で、比較する案が同時にまばたきできる時だけ表示します。思案・喜びの組込みまばたきは各案で同じ時刻に再生します。静止比較と簡略化ではまばたきを抑えます。</p>
+    </section>
+  </main>
+  <template id="panel-template">
+    <figure>
+      <figcaption><strong></strong><span></span></figcaption>
+      <div class="stage">
+        <div class="ground"></div>
+        <canvas width="320" height="480" role="img"></canvas>
+        <img class="effect" alt="" hidden>
+      </div>
+      <div class="individual">
+        <button type="button">個別再生</button><output>0.00 秒</output>
+      </div>
+    </figure>
+  </template>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
