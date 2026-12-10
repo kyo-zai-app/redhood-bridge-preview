@@ -1,5 +1,6 @@
 import {choicesFor, defaults, isComplete, lengths, makeDeck, totalLength, validate, widths} from "./lesson.mjs";
 import {loadIllustration} from "./illustration.mjs";
+import {crossingFrame, planCrossing} from "./crossing.mjs";
 
 const $ = id => document.getElementById(id);
 const book = $("book");
@@ -15,6 +16,7 @@ const storageKey = "redhood-bridge-mode-2";
 const plainCaption = "木を くみあわせて、はしを つくろう";
 let settings = readSettings();
 let illustration;
+let crossingSteps;
 let deck, questionIndex, width, left, right;
 let parts = [];
 let history = [];
@@ -233,6 +235,9 @@ function changeParts(next, newId) {
   history.push(parts);
   parts = next;
   if (isComplete(width, parts)) {
+    const distance = (right - left + 2 * bankOffset) * scene.clientWidth;
+    crossingSteps = planCrossing(distance, $("sprite").clientWidth, illustration.running);
+    illustration.savePose();
     state = "celebrate";
     time = 0;
     $("caption").textContent = "ぴったり！";
@@ -380,21 +385,37 @@ function paintCelebration() {
   const finish = right + bankOffset;
   const short = quietMotion();
   const notice = short ? 210 : 570;
-  const run = short ? 850 : 1500 + width * 55;
+  const run = short ? 850 : crossingSteps * 190;
   const arrive = notice + run;
   const stop = short ? 120 : 290;
-  setCharacter(start);
+  const motion = illustration.running;
+  const distance = (finish - start) * scene.clientWidth;
+  const nominalDistance = (crossingSteps - motion.endOffset) * motion.stride / 1024 * $("sprite").clientWidth;
+  const strideScale = distance / nominalDistance;
   if (time < notice) {
-    illustration.paintPose(time < notice / 2 ? "T02-01" : "T02-02");
+    setCharacter(start);
+    const phase = Math.min(1, time / notice);
+    illustration.paintRun("ready", Math.floor(phase * motion.samplesPerStep),
+      1 + (strideScale - 1) * phase, Math.min(1, time / 145));
   } else if (time < arrive) {
     const fraction = (time - notice) / run;
-    setCharacter(start + (finish - start) * fraction);
-    const step = short ? 0 : Math.floor((time - notice) / 98) % 4;
-    illustration.paintPose(`T03-A${step + 1}`);
+    if (short) {
+      setCharacter(start + (finish - start) * fraction);
+      illustration.paintRun("loop", 2, strideScale);
+    } else {
+      const sample = crossingFrame(fraction, crossingSteps, motion);
+      setCharacter(start + (finish - start) * sample.progress);
+      illustration.paintRun(sample.clip, sample.frame, strideScale);
+    }
   } else {
     setCharacter(finish);
     const rest = time - arrive;
-    illustration.paintPose(rest < stop ? "T02-00" : rest < stop + 160 ? "T02-01" : "T02-A");
+    if (rest < stop * .60 && !short) {
+      illustration.paintRun("stop", motion.clips.stop.length - 1,
+        1 + (strideScale - 1) * (1 - rest / (stop * .60)));
+    } else {
+      illustration.paintPose(rest < stop ? "T02-00" : rest < stop + 160 ? "T02-01" : "T02-A");
+    }
     if (rest >= stop + 160 && $("sparkles").hidden) {
       $("sparkles").style.left = percent(finish + .03);
       $("sparkles").hidden = false;

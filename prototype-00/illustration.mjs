@@ -2,7 +2,8 @@ const assetRoot = new URL("./assets/character/", import.meta.url);
 const idleRoot = new URL("phase4/idle/cloth/web/", assetRoot);
 const gestureRoot = new URL("phase4/gestures/web/", assetRoot);
 const poseRoot = new URL("phase3b-2/key-poses/poses/", assetRoot);
-const poseNames = ["T02-00", "T02-01", "T02-A", "T02-02", "T03-A1", "T03-A2", "T03-A3", "T03-A4"];
+const runningRoot = new URL("./art/run/", import.meta.url);
+const poseNames = ["T02-00", "T02-01", "T02-A"];
 const frameMs = 40;
 const modulo = (n, length) => ((n % length) + length) % length;
 
@@ -79,33 +80,37 @@ function compositePose(image, name) {
   }
   context.putImageData(pixels, 0, 0);
 
-  const running = name.startsWith("T03");
-  const airborne = name === "T03-A2" || name === "T03-A4";
-  const roleHeight = running ? (airborne ? 328 : 350) : name === "T02-01" ? 337 : 365;
+  const roleHeight = name === "T02-01" ? 337 : 365;
   const scaledWidth = (right - left) * roleHeight / (bottom - top);
   return {
     surface,
     crop: [left, top, right - left, bottom - top],
-    target: [(256 - scaledWidth) / 2, 377 - roleHeight - (airborne ? 16 : 0), scaledWidth, roleHeight]
+    target: [(256 - scaledWidth) / 2, 377 - roleHeight, scaledWidth, roleHeight]
   };
 }
 
 export async function loadIllustration(landscape, sprite) {
-  const [background, cycle, gestures] = await Promise.all([
+  const [background, cycle, gestures, running] = await Promise.all([
     loadImage(new URL("./art/woodland.webp", import.meta.url)),
     readJson(new URL("cycle.json", idleRoot)),
-    readJson(new URL("gestures.json", gestureRoot))
+    readJson(new URL("gestures.json", gestureRoot)),
+    readJson(new URL("frames.json", runningRoot))
   ]);
   const tileUrl = (tile, root) => new URL(tile.url, root).href;
   const idleUrls = [...cycle.frames, ...Object.values(gestures.blinkPhases)].map(tile => tileUrl(tile, idleRoot));
   const gestureUrls = Object.values(gestures.gestures).flat().map(tile => tileUrl(tile, gestureRoot));
   const urls = [...new Set([...idleUrls, ...gestureUrls])];
-  const [images, poses] = await Promise.all([
+  const [images, poses, runs] = await Promise.all([
     Promise.all(urls.map(async url => [url, await loadImage(url)])),
-    Promise.all(poseNames.map(async name => [name, compositePose(await loadImage(new URL(`${name}.webp`, poseRoot)), name)]))
+    Promise.all(poseNames.map(async name => [name, compositePose(await loadImage(new URL(`${name}.webp`, poseRoot)), name)])),
+    Promise.all(Object.keys(running.clips).map(async name => [name, await loadImage(new URL(`${name}.webp`, runningRoot))]))
   ]).then(groups => groups.map(entries => new Map(entries)));
   const sceneContext = landscape.getContext("2d", {alpha: false});
   const spriteContext = sprite.getContext("2d");
+  const previous = document.createElement("canvas");
+  previous.width = sprite.width;
+  previous.height = sprite.height;
+  const previousContext = previous.getContext("2d");
   let painted;
   const idleCount = cycle.frames.length;
 
@@ -117,6 +122,27 @@ export async function loadIllustration(landscape, sprite) {
   }
 
   return {
+    running,
+    savePose() {
+      previousContext.clearRect(0, 0, 256, 384);
+      previousContext.drawImage(sprite, 0, 0);
+    },
+    paintRun(clip, frame, scale = 1, blend = 1) {
+      const signature = `${clip}/${frame}/${scale}/${blend}`;
+      if (painted === signature) return;
+      painted = signature;
+      const column = frame % running.columns;
+      const row = Math.floor(frame / running.columns);
+      spriteContext.clearRect(0, 0, 256, 384);
+      if (blend < 1) {
+        spriteContext.globalAlpha = 1 - blend;
+        spriteContext.drawImage(previous, 0, 0);
+      }
+      spriteContext.globalAlpha = blend;
+      spriteContext.drawImage(runs.get(clip), column * 256, row * 384, 256, 384,
+        128 * (1 - scale), 0, 256 * scale, 384);
+      spriteContext.globalAlpha = 1;
+    },
     paintScene(left, right) {
       const pixels = Math.min(2, window.devicePixelRatio || 1);
       landscape.width = Math.round(landscape.clientWidth * pixels);
